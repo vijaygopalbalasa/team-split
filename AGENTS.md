@@ -4,7 +4,7 @@
 
 ## What This App Does
 
-USDC revenue splitter on Arc Testnet. Teams create immutable splits with fixed basis-point shares; anyone pays USDC in; members withdraw their share at any time via pull accounting.
+USDC revenue splitter on Arc (testnet and mainnet). Teams create immutable splits with fixed basis-point shares; anyone pays USDC in; members withdraw their share at any time via pull accounting.
 
 ## Tech Stack
 
@@ -43,7 +43,7 @@ Live at `0xd6989212dbf1c7f4431a5dde20cbe08cfb3a38d5` (chain 5042), source verifi
 - USDC token address is passed in the constructor (same 0x3600... on both Arc networks)
 - Shares are basis points (10,000 = 100%). Dust from rounding goes to the last member.
 - No owner, no admin, no upgradeability, no fees.
-- Adding Arc mainnet: deploy with the same constructor arg, add an entry in CHAIN_CONFIGS in src/contract-config.ts.
+- Arc Testnet and Arc mainnet are both deployed; their addresses are in CHAIN_CONFIGS in src/contract-config.ts.
 
 ## To Run
 
